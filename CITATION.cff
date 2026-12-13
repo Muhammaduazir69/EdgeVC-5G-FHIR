@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "EdgeVC-5G-FHIR: simulation code for edge-verified credentials, break-glass auditing and an adversarial evaluation of FHIR access over 5G New Radio"
+authors:
+  - family-names: Uzair
+    given-names: Muhammad
+    affiliation: "Department of Computer Science, COMSATS University Islamabad, Islamabad 45550, Pakistan"
+    orcid: "https://orcid.org/0009-0002-4104-2680"
+    email: muhammaduzairr69@gmail.com
+repository-code: "https://github.com/Muhammaduazir69/EdgeVC-5G-FHIR"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
+keywords:
+  - Named Data Networking
+  - verifiable credentials
+  - access control
+  - break-glass
+  - adversarial evaluation
+  - 5G NR
+  - Simu5G
+  - FHIR
+  - OMNeT++

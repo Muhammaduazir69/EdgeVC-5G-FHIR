@@ -21,7 +21,7 @@ Clinicians on handheld devices fetch FHIR health records over a private 5G stand
 
 ## Full dataset (Figshare)
 
-Per-request logs (Interests with attack labels, decisions, status applies, credential lifecycle), the OMNeT++ scalar files with the Simu5G radio statistics, console logs and the screenshots are archived as a separate dataset on Figshare (EdgeVC-5G-FHIR dataset; the DOI is listed here once the record is public). Each archive keeps the repository paths, so unzipping it at the repository root places every file where the scripts expect it.
+Per-request logs (Interests with attack labels, decisions, status applies, credential lifecycle), the OMNeT++ scalar files with the Simu5G radio statistics, console logs and the screenshots are archived as a separate dataset on Figshare (EdgeVC-5G-FHIR dataset, https://doi.org/10.6084/m9.figshare.35308918). Each archive keeps the repository paths, so unzipping it at the repository root places every file where the scripts expect it.
 
 | Archive | Contents |
 |---|---|
